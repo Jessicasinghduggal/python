@@ -12,4 +12,4 @@ A collection of Python programs and small exercises.
 - `profile.py`: prints a simple profile
 - `calculator.py`: basic arithmetic calculator
 - `stringmethods.py`: string methods, palindrome checker and vowel counter
-- `conditions.py`: practice with conditional statements
+- `conditions.py`: practice with conditional statements grade checker and leap year checker
